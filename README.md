@@ -22,17 +22,7 @@ sudo usermod -aG dialout $USER
 
 두 번째 줄은 USB 장치 권한이며, **로그아웃했다가 다시 로그인**해야 적용됩니다.
 
-압축을 풀고 실행:
-
-```bash
-tar xzf conveyor_ui_ubuntu.tar.gz
-cd conveyor_ui
-./run.sh
-```
-
-- 장비 없이 화면만 보기: `./run.sh --demo`
-
-저장소에서 받아 파이썬으로 바로 실행해도 됩니다:
+실행:
 
 ```bash
 git clone https://github.com/daengdaengjoa/conveyor.git
