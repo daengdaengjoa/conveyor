@@ -31,6 +31,16 @@ cd conveyor_ui
 ```
 
 - 장비 없이 화면만 보기: `./run.sh --demo`
+
+저장소에서 받아 파이썬으로 바로 실행해도 됩니다:
+
+```bash
+git clone https://github.com/daengdaengjoa/conveyor.git
+cd conveyor
+python3 conveyor_ui.py
+```
+
+- 장비 없이 화면만 보기: `python3 conveyor_ui.py --demo`
 - 구동기 포트는 보통 `/dev/ttyACM0` 입니다
 - 포트가 바쁘다고 나오면 같은 포트를 쓰는 다른 프로그램(`ModemManager` 포함)이 있는지 확인합니다
 - 한 포트를 두 프로그램에서 동시에 열지 마세요
